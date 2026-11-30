@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "singer_pages",
+  "info": {
+    "singularName": "singer-page",
+    "pluralName": "singer-pages",
+    "displayName": "Singers Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.common-hero-without-image",
+      "repeatable": false
+    },
+    "search_suggestions": {
+      "type": "component",
+      "component": "shared.text",
+      "repeatable": true
+    },
+    "enquiry": {
+      "type": "component",
+      "component": "shared.about-and-csr-enquiry",
+      "repeatable": false
+    }
+  }
+}

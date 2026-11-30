@@ -167,6 +167,29 @@ export interface SharedCentredNote extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedCircusBand extends Struct.ComponentSchema {
+  collectionName: 'components_shared_circus_bands';
+  info: {
+    displayName: 'Circus band';
+  };
+  attributes: {
+    button_text: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SharedCircusSpec extends Struct.ComponentSchema {
+  collectionName: 'components_shared_circus_specs';
+  info: {
+    displayName: 'Circus spec';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
 export interface SharedCommonHero extends Struct.ComponentSchema {
   collectionName: 'components_shared_common_heroes';
   info: {
@@ -192,6 +215,156 @@ export interface SharedCommonHeroWithoutImage extends Struct.ComponentSchema {
   attributes: {
     description: Schema.Attribute.Text;
     heading: Schema.Attribute.Text;
+  };
+}
+
+export interface SharedConcertCredit extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_credits';
+  info: {
+    displayName: 'Concert credit';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertDebut extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_debuts';
+  info: {
+    displayName: 'Concert debut';
+  };
+  attributes: {
+    credits: Schema.Attribute.Component<'shared.concert-credit', true>;
+    description: Schema.Attribute.Text;
+    edition: Schema.Attribute.String;
+    heading: Schema.Attribute.String;
+    lead: Schema.Attribute.Text;
+    tag: Schema.Attribute.String;
+    venue: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertDetail extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_details';
+  info: {
+    displayName: 'Concert detail';
+  };
+  attributes: {
+    credits: Schema.Attribute.Component<'shared.concert-credit', true>;
+    description: Schema.Attribute.Text;
+    heading: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertEvent extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_events';
+  info: {
+    displayName: 'Concert event';
+  };
+  attributes: {
+    date: Schema.Attribute.Date;
+    description: Schema.Attribute.Text;
+    details: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images'>;
+    ticket_link: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertFeature extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_features';
+  info: {
+    displayName: 'Concert feature';
+  };
+  attributes: {
+    button_link: Schema.Attribute.String;
+    button_text: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Media<'images'>;
+    italic_note: Schema.Attribute.String;
+    note: Schema.Attribute.String;
+    poster_date: Schema.Attribute.Text;
+    poster_logo: Schema.Attribute.Media<'images'>;
+    section_name: Schema.Attribute.String;
+    sub_heading: Schema.Attribute.String;
+    tag: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertNav extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_navs';
+  info: {
+    displayName: 'Concert next link';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    link: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertStage extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_stages';
+  info: {
+    displayName: 'Concert stage photo';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    logo: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface SharedConcertStory extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_storys';
+  info: {
+    displayName: 'Concert story';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    heading: Schema.Attribute.String;
+    section_name: Schema.Attribute.String;
+    sub_heading: Schema.Attribute.Text;
+  };
+}
+
+export interface SharedConcertUpcoming extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_upcomings';
+  info: {
+    displayName: 'Upcoming concerts';
+  };
+  attributes: {
+    concerts: Schema.Attribute.Component<'shared.concert-event', true>;
+    heading: Schema.Attribute.String;
+  };
+}
+
+export interface SharedConcertVoices extends Struct.ComponentSchema {
+  collectionName: 'components_shared_concert_voicess';
+  info: {
+    displayName: 'Concert voices';
+  };
+  attributes: {
+    heading: Schema.Attribute.String;
+    singers: Schema.Attribute.Relation<'oneToMany', 'api::singer.singer'>;
+  };
+}
+
+export interface SharedEmceeRoleProfile extends Struct.ComponentSchema {
+  collectionName: 'components_shared_emcee_role_profiles';
+  info: {
+    displayName: 'Emcee role profile';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    hero_image: Schema.Attribute.Media<'images'>;
+    lead: Schema.Attribute.Text;
+    live_sets: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::youtube-video.youtube-video'
+    >;
+    note: Schema.Attribute.String;
+    portrait: Schema.Attribute.Media<'images'>;
   };
 }
 
@@ -325,6 +498,70 @@ export interface SharedImageOnly extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedInstrumentalistEnsembleNote
+  extends Struct.ComponentSchema {
+  collectionName: 'components_shared_instrumentalist_ensemble_notes';
+  info: {
+    displayName: 'Instrumentalist ensemble note';
+  };
+  attributes: {
+    link_text: Schema.Attribute.String;
+    link_url: Schema.Attribute.String;
+    text: Schema.Attribute.String;
+  };
+}
+
+export interface SharedInstrumentalistInstrument
+  extends Struct.ComponentSchema {
+  collectionName: 'components_shared_instrumentalist_instruments';
+  info: {
+    displayName: 'Instrumentalist instrument';
+  };
+  attributes: {
+    instrument: Schema.Attribute.Enumeration<
+      [
+        'Violin',
+        'Viola',
+        'Cello',
+        'Saxophone',
+        'Flute',
+        'Dizi',
+        'Piano',
+        'Keyboard',
+        'Harp',
+        'Guitar',
+        'Bass',
+        'Drums',
+        'Percussion',
+      ]
+    > &
+      Schema.Attribute.Required;
+  };
+}
+
+export interface SharedMagicianOption extends Struct.ComponentSchema {
+  collectionName: 'components_shared_magician_options';
+  info: {
+    displayName: 'Magician option';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    image: Schema.Attribute.Media<'images'>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SharedMagicianPage extends Struct.ComponentSchema {
+  collectionName: 'components_shared_magician_pages';
+  info: {
+    displayName: 'Magician page';
+  };
+  attributes: {
+    also_consider_title: Schema.Attribute.String;
+    back_link_text: Schema.Attribute.String;
+  };
+}
+
 export interface SharedMedia extends Struct.ComponentSchema {
   collectionName: 'components_shared_media';
   info: {
@@ -406,6 +643,20 @@ export interface SharedRepertoireSection extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedReviewWidget extends Struct.ComponentSchema {
+  collectionName: 'components_shared_review_widgets';
+  info: {
+    displayName: 'Review widget';
+  };
+  attributes: {
+    embedsocial_ref: Schema.Attribute.String;
+    tab: Schema.Attribute.Enumeration<
+      ['All', 'Weddings', 'Corporate', 'Private Parties']
+    >;
+    tab_label: Schema.Attribute.String;
+  };
+}
+
 export interface SharedRichText extends Struct.ComponentSchema {
   collectionName: 'components_shared_rich_texts';
   info: {
@@ -441,6 +692,28 @@ export interface SharedSeo extends Struct.ComponentSchema {
     metaDescription: Schema.Attribute.Text & Schema.Attribute.Required;
     metaTitle: Schema.Attribute.String & Schema.Attribute.Required;
     shareImage: Schema.Attribute.Media<'images'>;
+  };
+}
+
+export interface SharedSingerHighlight extends Struct.ComponentSchema {
+  collectionName: 'components_shared_singer_highlights';
+  info: {
+    displayName: 'Singer highlight';
+  };
+  attributes: {
+    body: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface SharedSingerReel extends Struct.ComponentSchema {
+  collectionName: 'components_shared_singer_reels';
+  info: {
+    displayName: 'Singer reel';
+  };
+  attributes: {
+    link: Schema.Attribute.String;
+    poster: Schema.Attribute.Media<'images'>;
   };
 }
 
@@ -602,6 +875,17 @@ export interface SharedTimelineSection extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedVideoFilterOption extends Struct.ComponentSchema {
+  collectionName: 'components_shared_video_filter_options';
+  info: {
+    displayName: 'Video filter option';
+  };
+  attributes: {
+    description: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface SharedVideoGroup extends Struct.ComponentSchema {
   collectionName: 'components_shared_video_groups';
   info: {
@@ -682,8 +966,21 @@ declare module '@strapi/strapi' {
       'shared.band-section': SharedBandSection;
       'shared.booking-process-section': SharedBookingProcessSection;
       'shared.centred-note': SharedCentredNote;
+      'shared.circus-band': SharedCircusBand;
+      'shared.circus-spec': SharedCircusSpec;
       'shared.common-hero': SharedCommonHero;
       'shared.common-hero-without-image': SharedCommonHeroWithoutImage;
+      'shared.concert-credit': SharedConcertCredit;
+      'shared.concert-debut': SharedConcertDebut;
+      'shared.concert-detail': SharedConcertDetail;
+      'shared.concert-event': SharedConcertEvent;
+      'shared.concert-feature': SharedConcertFeature;
+      'shared.concert-nav': SharedConcertNav;
+      'shared.concert-stage': SharedConcertStage;
+      'shared.concert-story': SharedConcertStory;
+      'shared.concert-upcoming': SharedConcertUpcoming;
+      'shared.concert-voices': SharedConcertVoices;
+      'shared.emcee-role-profile': SharedEmceeRoleProfile;
       'shared.ensemble-format': SharedEnsembleFormat;
       'shared.ensemble-intro': SharedEnsembleIntro;
       'shared.experience-section': SharedExperienceSection;
@@ -693,15 +990,22 @@ declare module '@strapi/strapi' {
       'shared.heading-sub-heading-and-repeated-line': SharedHeadingSubHeadingAndRepeatedLine;
       'shared.hero': SharedHero;
       'shared.image-only': SharedImageOnly;
+      'shared.instrumentalist-ensemble-note': SharedInstrumentalistEnsembleNote;
+      'shared.instrumentalist-instrument': SharedInstrumentalistInstrument;
+      'shared.magician-option': SharedMagicianOption;
+      'shared.magician-page': SharedMagicianPage;
       'shared.media': SharedMedia;
       'shared.occasion': SharedOccasion;
       'shared.page-banner': SharedPageBanner;
       'shared.quote': SharedQuote;
       'shared.rating-section': SharedRatingSection;
       'shared.repertoire-section': SharedRepertoireSection;
+      'shared.review-widget': SharedReviewWidget;
       'shared.rich-text': SharedRichText;
       'shared.section-heading': SharedSectionHeading;
       'shared.seo': SharedSeo;
+      'shared.singer-highlight': SharedSingerHighlight;
+      'shared.singer-reel': SharedSingerReel;
       'shared.singers-with-category': SharedSingersWithCategory;
       'shared.slider': SharedSlider;
       'shared.story-banner': SharedStoryBanner;
@@ -713,6 +1017,7 @@ declare module '@strapi/strapi' {
       'shared.tiles-with-link': SharedTilesWithLink;
       'shared.timeline-item': SharedTimelineItem;
       'shared.timeline-section': SharedTimelineSection;
+      'shared.video-filter-option': SharedVideoFilterOption;
       'shared.video-group': SharedVideoGroup;
       'shared.video-section': SharedVideoSection;
       'shared.wedding-perk-section': SharedWeddingPerkSection;

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_circus_specs",
+  "info": {
+    "displayName": "Circus spec"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

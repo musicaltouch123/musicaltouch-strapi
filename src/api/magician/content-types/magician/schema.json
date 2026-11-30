@@ -1,0 +1,73 @@
+{
+  "kind": "collectionType",
+  "collectionName": "magicians",
+  "info": {
+    "singularName": "magician",
+    "pluralName": "magicians",
+    "displayName": "Magician"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "order": {
+      "type": "integer"
+    },
+    "format": {
+      "type": "string"
+    },
+    "blurb": {
+      "type": "text"
+    },
+    "card_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "lead": {
+      "type": "string"
+    },
+    "band_line": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "text"
+    },
+    "hero_texture": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "portrait": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "videos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::youtube-video.youtube-video"
+    },
+    "options": {
+      "type": "component",
+      "component": "shared.magician-option",
+      "repeatable": true
+    }
+  }
+}

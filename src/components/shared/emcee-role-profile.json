@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_shared_emcee_role_profiles",
+  "info": {
+    "displayName": "Emcee role profile"
+  },
+  "options": {},
+  "attributes": {
+    "lead": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "note": {
+      "type": "string"
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "portrait": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "live_sets": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::youtube-video.youtube-video"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_magician_options",
+  "info": {
+    "displayName": "Magician option"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

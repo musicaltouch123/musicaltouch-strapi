@@ -1,0 +1,43 @@
+{
+  "kind": "singleType",
+  "collectionName": "instrumentalists_pages",
+  "info": {
+    "singularName": "instrumentalists-page",
+    "pluralName": "instrumentalists-pages",
+    "displayName": "Instrumentalists Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.common-hero-without-image",
+      "repeatable": false
+    },
+    "soloists_section": {
+      "type": "component",
+      "component": "shared.section-heading",
+      "repeatable": false
+    },
+    "ensemble_note": {
+      "type": "component",
+      "component": "shared.instrumentalist-ensemble-note",
+      "repeatable": false
+    },
+    "browse_title": {
+      "type": "string"
+    },
+    "faq": {
+      "type": "component",
+      "component": "shared.faq-section",
+      "repeatable": false
+    },
+    "enquiry": {
+      "type": "component",
+      "component": "shared.about-and-csr-enquiry",
+      "repeatable": false
+    }
+  }
+}

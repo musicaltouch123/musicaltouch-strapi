@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "partners",
+  "info": {
+    "singularName": "partner",
+    "pluralName": "partners",
+    "displayName": "Partner"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::partner-category.partner-category",
+      "inversedBy": "partners"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "offer": {
+      "type": "string"
+    },
+    "voucher_headline": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "text"
+    },
+    "link": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_review_widgets",
+  "info": {
+    "displayName": "Review widget"
+  },
+  "options": {},
+  "attributes": {
+    "tab": {
+      "type": "enumeration",
+      "enum": [
+        "All",
+        "Weddings",
+        "Corporate",
+        "Private Parties"
+      ]
+    },
+    "tab_label": {
+      "type": "string"
+    },
+    "embedsocial_ref": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

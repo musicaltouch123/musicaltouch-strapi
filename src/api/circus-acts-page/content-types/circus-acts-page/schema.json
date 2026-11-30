@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "circus_acts_pages",
+  "info": {
+    "singularName": "circus-acts-page",
+    "pluralName": "circus-acts-pages",
+    "displayName": "Circus Acts Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.common-hero-without-image",
+      "repeatable": false
+    },
+    "band": {
+      "type": "component",
+      "component": "shared.circus-band",
+      "repeatable": false
+    },
+    "also_consider_title": {
+      "type": "string"
+    },
+    "back_link_text": {
+      "type": "string"
+    },
+    "back_link": {
+      "type": "string"
+    },
+    "enquiry": {
+      "type": "component",
+      "component": "shared.about-and-csr-enquiry",
+      "repeatable": false
+    }
+  }
+}

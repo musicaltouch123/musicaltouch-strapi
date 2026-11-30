@@ -676,6 +676,112 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiCircusActCircusAct extends Struct.CollectionTypeSchema {
+  collectionName: 'circus_acts';
+  info: {
+    displayName: 'Circus Act';
+    pluralName: 'circus-acts';
+    singularName: 'circus-act';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    blurb: Schema.Attribute.Text;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    format: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images'>;
+    intro: Schema.Attribute.Text;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::circus-act.circus-act'
+    > &
+      Schema.Attribute.Private;
+    name: Schema.Attribute.String & Schema.Attribute.Required;
+    order: Schema.Attribute.Integer;
+    publishedAt: Schema.Attribute.DateTime;
+    slug: Schema.Attribute.UID<'name'> & Schema.Attribute.Required;
+    specs: Schema.Attribute.Component<'shared.circus-spec', true>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    video: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::youtube-video.youtube-video'
+    >;
+  };
+}
+
+export interface ApiCircusActsPageCircusActsPage
+  extends Struct.SingleTypeSchema {
+  collectionName: 'circus_acts_pages';
+  info: {
+    displayName: 'Circus Acts Page';
+    pluralName: 'circus-acts-pages';
+    singularName: 'circus-acts-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    also_consider_title: Schema.Attribute.String;
+    back_link: Schema.Attribute.String;
+    back_link_text: Schema.Attribute.String;
+    band: Schema.Attribute.Component<'shared.circus-band', false>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    hero: Schema.Attribute.Component<'shared.common-hero-without-image', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::circus-acts-page.circus-acts-page'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiConcertsPageConcertsPage extends Struct.SingleTypeSchema {
+  collectionName: 'concerts_pages';
+  info: {
+    displayName: 'Concerts Page';
+    pluralName: 'concerts-pages';
+    singularName: 'concerts-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    features: Schema.Attribute.Component<'shared.concert-feature', true>;
+    hero: Schema.Attribute.Component<
+      'shared.about-and-csr-first-component',
+      false
+    >;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::concerts-page.concerts-page'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiCorporateEmceeCorporateEmcee
   extends Struct.SingleTypeSchema {
   collectionName: 'corporate_emcees';
@@ -908,6 +1014,122 @@ export interface ApiDjDj extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiEchoesOfUsEchoesOfUs extends Struct.SingleTypeSchema {
+  collectionName: 'echoes_of_uses';
+  info: {
+    displayName: 'Echoes of Us';
+    pluralName: 'echoes-of-uses';
+    singularName: 'echoes-of-us';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    debut: Schema.Attribute.Component<'shared.concert-debut', false>;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    gallery: Schema.Attribute.Component<'shared.slider', false>;
+    hero: Schema.Attribute.Component<'shared.page-banner', false>;
+    intro: Schema.Attribute.Component<'shared.concert-story', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::echoes-of-us.echoes-of-us'
+    > &
+      Schema.Attribute.Private;
+    next_link: Schema.Attribute.Component<'shared.concert-nav', false>;
+    publishedAt: Schema.Attribute.DateTime;
+    stage_photo: Schema.Attribute.Component<'shared.concert-stage', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    voices: Schema.Attribute.Component<'shared.concert-voices', false>;
+    watch: Schema.Attribute.Component<'shared.experience-section', false>;
+  };
+}
+
+export interface ApiEgaExperienceEgaExperience extends Struct.SingleTypeSchema {
+  collectionName: 'ega_experiences';
+  info: {
+    displayName: 'EGA Experience';
+    pluralName: 'ega-experiences';
+    singularName: 'ega-experience';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    detail: Schema.Attribute.Component<'shared.concert-detail', false>;
+    gallery: Schema.Attribute.Component<'shared.slider', false>;
+    hero: Schema.Attribute.Component<'shared.page-banner', false>;
+    intro: Schema.Attribute.Component<'shared.concert-story', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::ega-experience.ega-experience'
+    > &
+      Schema.Attribute.Private;
+    next_link: Schema.Attribute.Component<'shared.concert-nav', false>;
+    publishedAt: Schema.Attribute.DateTime;
+    upcoming: Schema.Attribute.Component<'shared.concert-upcoming', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiEmceeEmcee extends Struct.CollectionTypeSchema {
+  collectionName: 'emcees';
+  info: {
+    displayName: 'Emcee';
+    pluralName: 'emcees';
+    singularName: 'emcee';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    band_line: Schema.Attribute.String;
+    corporate: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    corporate_order: Schema.Attribute.Integer;
+    corporate_profile: Schema.Attribute.Component<
+      'shared.emcee-role-profile',
+      false
+    >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    grade: Schema.Attribute.Enumeration<['Premium', 'Standard']>;
+    image: Schema.Attribute.Media<'images'>;
+    kind: Schema.Attribute.Enumeration<['Singer-Emcee', 'Dedicated']> &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<'Dedicated'>;
+    language: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<'oneToMany', 'api::emcee.emcee'> &
+      Schema.Attribute.Private;
+    name: Schema.Attribute.String & Schema.Attribute.Required;
+    order: Schema.Attribute.Integer;
+    publishedAt: Schema.Attribute.DateTime;
+    singer: Schema.Attribute.Relation<'oneToOne', 'api::singer.singer'>;
+    slug: Schema.Attribute.UID<'name'> & Schema.Attribute.Required;
+    tier: Schema.Attribute.Enumeration<['Gold', 'Silver', 'Bronze']>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    wedding: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
+    wedding_profile: Schema.Attribute.Component<
+      'shared.emcee-role-profile',
+      false
+    >;
+  };
+}
+
 export interface ApiGlobalGlobal extends Struct.SingleTypeSchema {
   collectionName: 'globals';
   info: {
@@ -983,6 +1205,92 @@ export interface ApiHomeHome extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiInstrumentalistInstrumentalist
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'instrumentalists';
+  info: {
+    displayName: 'Instrumentalist';
+    pluralName: 'instrumentalists';
+    singularName: 'instrumentalist';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    band_line: Schema.Attribute.String;
+    card_image: Schema.Attribute.Media<'images'>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    description: Schema.Attribute.Text;
+    instruments: Schema.Attribute.Component<
+      'shared.instrumentalist-instrument',
+      true
+    >;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::instrumentalist.instrumentalist'
+    > &
+      Schema.Attribute.Private;
+    name: Schema.Attribute.String & Schema.Attribute.Required;
+    one_liner: Schema.Attribute.String;
+    portrait: Schema.Attribute.Media<'images'>;
+    premium: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    publishedAt: Schema.Attribute.DateTime;
+    reels: Schema.Attribute.Component<'shared.youtube-with-cover', true>;
+    slug: Schema.Attribute.UID<'name'> & Schema.Attribute.Required;
+    soloist: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    youtube_videos: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::youtube-video.youtube-video'
+    >;
+  };
+}
+
+export interface ApiInstrumentalistsPageInstrumentalistsPage
+  extends Struct.SingleTypeSchema {
+  collectionName: 'instrumentalists_pages';
+  info: {
+    displayName: 'Instrumentalists Page';
+    pluralName: 'instrumentalists-pages';
+    singularName: 'instrumentalists-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    browse_title: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    ensemble_note: Schema.Attribute.Component<
+      'shared.instrumentalist-ensemble-note',
+      false
+    >;
+    faq: Schema.Attribute.Component<'shared.faq-section', false>;
+    hero: Schema.Attribute.Component<'shared.common-hero-without-image', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::instrumentalists-page.instrumentalists-page'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    soloists_section: Schema.Attribute.Component<
+      'shared.section-heading',
+      false
+    >;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiJazzBandJazzBand extends Struct.SingleTypeSchema {
   collectionName: 'jazz_bands';
   info: {
@@ -1015,6 +1323,147 @@ export interface ApiJazzBandJazzBand extends Struct.SingleTypeSchema {
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     video_section: Schema.Attribute.Component<'shared.video-section', false>;
+  };
+}
+
+export interface ApiMagicianMagician extends Struct.CollectionTypeSchema {
+  collectionName: 'magicians';
+  info: {
+    displayName: 'Magician';
+    pluralName: 'magicians';
+    singularName: 'magician';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    band_line: Schema.Attribute.String;
+    bio: Schema.Attribute.Text;
+    blurb: Schema.Attribute.Text;
+    card_image: Schema.Attribute.Media<'images'>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    format: Schema.Attribute.String;
+    hero_texture: Schema.Attribute.Media<'images'>;
+    lead: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::magician.magician'
+    > &
+      Schema.Attribute.Private;
+    name: Schema.Attribute.String & Schema.Attribute.Required;
+    options: Schema.Attribute.Component<'shared.magician-option', true>;
+    order: Schema.Attribute.Integer;
+    portrait: Schema.Attribute.Media<'images'>;
+    publishedAt: Schema.Attribute.DateTime;
+    slug: Schema.Attribute.UID<'name'> & Schema.Attribute.Required;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    videos: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::youtube-video.youtube-video'
+    >;
+  };
+}
+
+export interface ApiPartnerCategoryPartnerCategory
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'partner_categories';
+  info: {
+    displayName: 'Partner Category';
+    pluralName: 'partner-categories';
+    singularName: 'partner-category';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::partner-category.partner-category'
+    > &
+      Schema.Attribute.Private;
+    order: Schema.Attribute.Integer;
+    partners: Schema.Attribute.Relation<'oneToMany', 'api::partner.partner'>;
+    publishedAt: Schema.Attribute.DateTime;
+    title: Schema.Attribute.String & Schema.Attribute.Required;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiPartnerPartner extends Struct.CollectionTypeSchema {
+  collectionName: 'partners';
+  info: {
+    displayName: 'Partner';
+    pluralName: 'partners';
+    singularName: 'partner';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    category: Schema.Attribute.Relation<
+      'manyToOne',
+      'api::partner-category.partner-category'
+    >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    link: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::partner.partner'
+    > &
+      Schema.Attribute.Private;
+    logo: Schema.Attribute.Media<'images'>;
+    name: Schema.Attribute.String & Schema.Attribute.Required;
+    offer: Schema.Attribute.String;
+    order: Schema.Attribute.Integer;
+    publishedAt: Schema.Attribute.DateTime;
+    terms: Schema.Attribute.Text;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    voucher_headline: Schema.Attribute.String;
+  };
+}
+
+export interface ApiPartnersPagePartnersPage extends Struct.SingleTypeSchema {
+  collectionName: 'partners_pages';
+  info: {
+    displayName: 'Partners Page';
+    pluralName: 'partners-pages';
+    singularName: 'partners-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    hero: Schema.Attribute.Component<'shared.common-hero-without-image', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::partners-page.partners-page'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
   };
 }
 
@@ -1087,6 +1536,36 @@ export interface ApiPopOrchestraPopOrchestra extends Struct.SingleTypeSchema {
       'shared.testimonial-section',
       false
     >;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiPrivacyPolicyPrivacyPolicy extends Struct.SingleTypeSchema {
+  collectionName: 'privacy_policies';
+  info: {
+    displayName: 'Privacy Policy';
+    pluralName: 'privacy-policies';
+    singularName: 'privacy-policy';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    body: Schema.Attribute.RichText;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    last_updated: Schema.Attribute.Date;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::privacy-policy.privacy-policy'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1175,6 +1654,36 @@ export interface ApiSignatureBandSignatureBand extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiSingerPageSingerPage extends Struct.SingleTypeSchema {
+  collectionName: 'singer_pages';
+  info: {
+    displayName: 'Singers Page';
+    pluralName: 'singer-pages';
+    singularName: 'singer-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    hero: Schema.Attribute.Component<'shared.common-hero-without-image', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::singer-page.singer-page'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    search_suggestions: Schema.Attribute.Component<'shared.text', true>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiSingerSinger extends Struct.CollectionTypeSchema {
   collectionName: 'singers';
   info: {
@@ -1186,6 +1695,9 @@ export interface ApiSingerSinger extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    also_consider: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
+    band_line: Schema.Attribute.String;
+    behind_the_music: Schema.Attribute.Text;
     category: Schema.Attribute.Enumeration<
       ['Exclusive Singers', 'Non-Exclusive Singers']
     >;
@@ -1193,6 +1705,9 @@ export interface ApiSingerSinger extends Struct.CollectionTypeSchema {
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     description: Schema.Attribute.Text;
+    gender: Schema.Attribute.Enumeration<['Female', 'Male']>;
+    hero_image: Schema.Attribute.Media<'images'>;
+    highlights: Schema.Attribute.Component<'shared.singer-highlight', true>;
     image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     in_concert_video: Schema.Attribute.Component<
       'shared.youtube-with-cover',
@@ -1200,14 +1715,20 @@ export interface ApiSingerSinger extends Struct.CollectionTypeSchema {
     >;
     insta_link: Schema.Attribute.String;
     language: Schema.Attribute.String;
+    local_name: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
       'api::singer.singer'
     > &
       Schema.Attribute.Private;
+    note: Schema.Attribute.String;
     one_liner: Schema.Attribute.String;
+    order: Schema.Attribute.Integer;
+    portrait: Schema.Attribute.Media<'images'>;
     publishedAt: Schema.Attribute.DateTime;
+    reels: Schema.Attribute.Component<'shared.singer-reel', true>;
+    slug: Schema.Attribute.UID<'title'>;
     spotify_links: Schema.Attribute.Component<'shared.text', true>;
     spotlight_image: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
@@ -1227,6 +1748,48 @@ export interface ApiSingerSinger extends Struct.CollectionTypeSchema {
       'manyToOne',
       'api::youtube-video.youtube-video'
     >;
+  };
+}
+
+export interface ApiSoloCategorySoloCategory
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'solo_categories';
+  info: {
+    displayName: 'Solo Category';
+    pluralName: 'solo-categories';
+    singularName: 'solo-category';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    blurb: Schema.Attribute.Text;
+    breadcrumb_label: Schema.Attribute.String;
+    browse_title: Schema.Attribute.String;
+    card_image: Schema.Attribute.Media<'images'>;
+    category: Schema.Attribute.Enumeration<
+      ['strings', 'saxophone', 'flute-dizi', 'piano', 'harp']
+    > &
+      Schema.Attribute.Required &
+      Schema.Attribute.Unique;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    description: Schema.Attribute.Text;
+    heading: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::solo-category.solo-category'
+    > &
+      Schema.Attribute.Private;
+    name: Schema.Attribute.String;
+    order: Schema.Attribute.Integer;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    video_groups: Schema.Attribute.Component<'shared.video-group', true>;
   };
 }
 
@@ -1256,6 +1819,7 @@ export interface ApiSpecialActSpecialAct extends Struct.SingleTypeSchema {
       'api::special-act.special-act'
     > &
       Schema.Attribute.Private;
+    magician_page: Schema.Attribute.Component<'shared.magician-page', false>;
     magicians_section: Schema.Attribute.Component<
       'shared.common-hero-without-image',
       false
@@ -1336,6 +1900,100 @@ export interface ApiStringQuartetStringQuartet extends Struct.SingleTypeSchema {
     publishedAt: Schema.Attribute.DateTime;
     repertoire: Schema.Attribute.Component<'shared.repertoire-section', false>;
     story_section: Schema.Attribute.Component<'shared.story-banner', false>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiTermsOfServiceTermsOfService
+  extends Struct.SingleTypeSchema {
+  collectionName: 'terms_of_services';
+  info: {
+    displayName: 'Terms of Service';
+    pluralName: 'terms-of-services';
+    singularName: 'terms-of-service';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    body: Schema.Attribute.RichText;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    last_updated: Schema.Attribute.Date;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::terms-of-service.terms-of-service'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    title: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiTestimonialsPageTestimonialsPage
+  extends Struct.SingleTypeSchema {
+  collectionName: 'testimonials_pages';
+  info: {
+    displayName: 'Testimonials Page';
+    pluralName: 'testimonials-pages';
+    singularName: 'testimonials-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    hero: Schema.Attribute.Component<'shared.common-hero-without-image', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::testimonials-page.testimonials-page'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    review_widgets: Schema.Attribute.Component<'shared.review-widget', true>;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiVideoPageVideoPage extends Struct.SingleTypeSchema {
+  collectionName: 'video_pages';
+  info: {
+    displayName: 'Video Page';
+    pluralName: 'video-pages';
+    singularName: 'video-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    ambiences: Schema.Attribute.Component<'shared.video-filter-option', true>;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    enquiry: Schema.Attribute.Component<'shared.about-and-csr-enquiry', false>;
+    hero: Schema.Attribute.Component<'shared.common-hero-without-image', false>;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::video-page.video-page'
+    > &
+      Schema.Attribute.Private;
+    popular_singers: Schema.Attribute.Component<'shared.text', true>;
+    popular_venues: Schema.Attribute.Component<'shared.text', true>;
+    publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1474,6 +2132,8 @@ export interface ApiYoutubeVideoYoutubeVideo
     draftAndPublish: true;
   };
   attributes: {
+    ambience: Schema.Attribute.Enumeration<['Intimate', 'Lively', 'Grand']>;
+    artists: Schema.Attribute.Relation<'oneToMany', 'api::singer.singer'>;
     band_category: Schema.Attribute.Relation<
       'manyToOne',
       'api::band-category.band-category'
@@ -1489,6 +2149,8 @@ export interface ApiYoutubeVideoYoutubeVideo
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     description: Schema.Attribute.Text;
+    duration: Schema.Attribute.String;
+    highlight: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -1497,8 +2159,10 @@ export interface ApiYoutubeVideoYoutubeVideo
       Schema.Attribute.Private;
     location: Schema.Attribute.String;
     occasion: Schema.Attribute.String;
+    other_artists: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     singer: Schema.Attribute.Relation<'oneToMany', 'api::singer.singer'>;
+    slug: Schema.Attribute.UID<'title'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -2024,23 +2688,41 @@ declare module '@strapi/strapi' {
       'api::band-category.band-category': ApiBandCategoryBandCategory;
       'api::band-type.band-type': ApiBandTypeBandType;
       'api::category.category': ApiCategoryCategory;
+      'api::circus-act.circus-act': ApiCircusActCircusAct;
+      'api::circus-acts-page.circus-acts-page': ApiCircusActsPageCircusActsPage;
+      'api::concerts-page.concerts-page': ApiConcertsPageConcertsPage;
       'api::corporate-emcee.corporate-emcee': ApiCorporateEmceeCorporateEmcee;
       'api::corporate.corporate': ApiCorporateCorporate;
       'api::csr.csr': ApiCsrCsr;
       'api::custom-instrumental.custom-instrumental': ApiCustomInstrumentalCustomInstrumental;
       'api::dj-profile.dj-profile': ApiDjProfileDjProfile;
       'api::dj.dj': ApiDjDj;
+      'api::echoes-of-us.echoes-of-us': ApiEchoesOfUsEchoesOfUs;
+      'api::ega-experience.ega-experience': ApiEgaExperienceEgaExperience;
+      'api::emcee.emcee': ApiEmceeEmcee;
       'api::global.global': ApiGlobalGlobal;
       'api::home.home': ApiHomeHome;
+      'api::instrumentalist.instrumentalist': ApiInstrumentalistInstrumentalist;
+      'api::instrumentalists-page.instrumentalists-page': ApiInstrumentalistsPageInstrumentalistsPage;
       'api::jazz-band.jazz-band': ApiJazzBandJazzBand;
+      'api::magician.magician': ApiMagicianMagician;
+      'api::partner-category.partner-category': ApiPartnerCategoryPartnerCategory;
+      'api::partner.partner': ApiPartnerPartner;
+      'api::partners-page.partners-page': ApiPartnersPagePartnersPage;
       'api::percussion-ensemble.percussion-ensemble': ApiPercussionEnsemblePercussionEnsemble;
       'api::pop-orchestra.pop-orchestra': ApiPopOrchestraPopOrchestra;
+      'api::privacy-policy.privacy-policy': ApiPrivacyPolicyPrivacyPolicy;
       'api::private-party.private-party': ApiPrivatePartyPrivateParty;
       'api::signature-band.signature-band': ApiSignatureBandSignatureBand;
+      'api::singer-page.singer-page': ApiSingerPageSingerPage;
       'api::singer.singer': ApiSingerSinger;
+      'api::solo-category.solo-category': ApiSoloCategorySoloCategory;
       'api::special-act.special-act': ApiSpecialActSpecialAct;
       'api::specialty-ensemble.specialty-ensemble': ApiSpecialtyEnsembleSpecialtyEnsemble;
       'api::string-quartet.string-quartet': ApiStringQuartetStringQuartet;
+      'api::terms-of-service.terms-of-service': ApiTermsOfServiceTermsOfService;
+      'api::testimonials-page.testimonials-page': ApiTestimonialsPageTestimonialsPage;
+      'api::video-page.video-page': ApiVideoPageVideoPage;
       'api::wedding-emcee.wedding-emcee': ApiWeddingEmceeWeddingEmcee;
       'api::wedding.wedding': ApiWeddingWedding;
       'api::worship-band.worship-band': ApiWorshipBandWorshipBand;

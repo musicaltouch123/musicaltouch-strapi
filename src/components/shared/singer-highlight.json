@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_singer_highlights",
+  "info": {
+    "displayName": "Singer highlight"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

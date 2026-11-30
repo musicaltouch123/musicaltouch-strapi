@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_circus_bands",
+  "info": {
+    "displayName": "Circus band"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "button_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -14,6 +14,10 @@
     "title": {
       "type": "string"
     },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
     "band_category": {
       "type": "relation",
       "relation": "manyToOne",
@@ -25,6 +29,14 @@
     },
     "occasion": {
       "type": "string"
+    },
+    "ambience": {
+      "type": "enumeration",
+      "enum": [
+        "Intimate",
+        "Lively",
+        "Grand"
+      ]
     },
     "video_link": {
       "type": "string"
@@ -41,6 +53,21 @@
     },
     "description": {
       "type": "text"
+    },
+    "artists": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::singer.singer"
+    },
+    "other_artists": {
+      "type": "string"
+    },
+    "highlight": {
+      "type": "boolean",
+      "default": false
+    },
+    "duration": {
+      "type": "string"
     },
     "singer": {
       "type": "relation",

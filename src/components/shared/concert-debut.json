@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_shared_concert_debuts",
+  "info": {
+    "displayName": "Concert debut"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "edition": {
+      "type": "string"
+    },
+    "venue": {
+      "type": "string"
+    },
+    "tag": {
+      "type": "string"
+    },
+    "lead": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "credits": {
+      "type": "component",
+      "component": "shared.concert-credit",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

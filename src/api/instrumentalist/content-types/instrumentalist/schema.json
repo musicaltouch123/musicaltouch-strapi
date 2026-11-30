@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "instrumentalists",
+  "info": {
+    "singularName": "instrumentalist",
+    "pluralName": "instrumentalists",
+    "displayName": "Instrumentalist"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "instruments": {
+      "type": "component",
+      "component": "shared.instrumentalist-instrument",
+      "repeatable": true
+    },
+    "soloist": {
+      "type": "boolean",
+      "default": false
+    },
+    "premium": {
+      "type": "boolean",
+      "default": false
+    },
+    "card_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "portrait": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "one_liner": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "reels": {
+      "type": "component",
+      "component": "shared.youtube-with-cover",
+      "repeatable": true
+    },
+    "youtube_videos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::youtube-video.youtube-video"
+    },
+    "band_line": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "concerts_pages",
+  "info": {
+    "singularName": "concerts-page",
+    "pluralName": "concerts-pages",
+    "displayName": "Concerts Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.about-and-csr-first-component",
+      "repeatable": false
+    },
+    "features": {
+      "type": "component",
+      "component": "shared.concert-feature",
+      "repeatable": true
+    },
+    "enquiry": {
+      "type": "component",
+      "component": "shared.about-and-csr-enquiry",
+      "repeatable": false
+    }
+  }
+}

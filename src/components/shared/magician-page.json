@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_magician_pages",
+  "info": {
+    "displayName": "Magician page"
+  },
+  "options": {},
+  "attributes": {
+    "also_consider_title": {
+      "type": "string"
+    },
+    "back_link_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

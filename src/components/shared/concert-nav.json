@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_concert_navs",
+  "info": {
+    "displayName": "Concert next link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

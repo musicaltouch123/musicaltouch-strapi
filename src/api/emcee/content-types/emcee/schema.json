@@ -1,0 +1,110 @@
+{
+  "kind": "collectionType",
+  "collectionName": "emcees",
+  "info": {
+    "singularName": "emcee",
+    "pluralName": "emcees",
+    "displayName": "Emcee"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "singer": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::singer.singer"
+    },
+    "kind": {
+      "type": "enumeration",
+      "enum": [
+        "Singer-Emcee",
+        "Dedicated"
+      ],
+      "required": true,
+      "default": "Dedicated"
+    },
+    "tier": {
+      "type": "enumeration",
+      "enum": [
+        "Gold",
+        "Silver",
+        "Bronze"
+      ],
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "kind"
+            },
+            "Singer-Emcee"
+          ]
+        }
+      }
+    },
+    "grade": {
+      "type": "enumeration",
+      "enum": [
+        "Premium",
+        "Standard"
+      ],
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "kind"
+            },
+            "Dedicated"
+          ]
+        }
+      }
+    },
+    "language": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "wedding": {
+      "type": "boolean",
+      "default": true
+    },
+    "corporate": {
+      "type": "boolean",
+      "default": false
+    },
+    "order": {
+      "type": "integer"
+    },
+    "corporate_order": {
+      "type": "integer"
+    },
+    "wedding_profile": {
+      "type": "component",
+      "component": "shared.emcee-role-profile",
+      "repeatable": false
+    },
+    "corporate_profile": {
+      "type": "component",
+      "component": "shared.emcee-role-profile",
+      "repeatable": false
+    },
+    "band_line": {
+      "type": "string"
+    }
+  }
+}

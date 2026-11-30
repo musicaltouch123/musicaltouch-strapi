@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "ega_experiences",
+  "info": {
+    "singularName": "ega-experience",
+    "pluralName": "ega-experiences",
+    "displayName": "EGA Experience"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "hero": {
+      "type": "component",
+      "component": "shared.page-banner",
+      "repeatable": false
+    },
+    "intro": {
+      "type": "component",
+      "component": "shared.concert-story",
+      "repeatable": false
+    },
+    "detail": {
+      "type": "component",
+      "component": "shared.concert-detail",
+      "repeatable": false
+    },
+    "gallery": {
+      "type": "component",
+      "component": "shared.slider",
+      "repeatable": false
+    },
+    "upcoming": {
+      "type": "component",
+      "component": "shared.concert-upcoming",
+      "repeatable": false
+    },
+    "next_link": {
+      "type": "component",
+      "component": "shared.concert-nav",
+      "repeatable": false
+    }
+  }
+}

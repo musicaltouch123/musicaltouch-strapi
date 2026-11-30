@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_concert_upcomings",
+  "info": {
+    "displayName": "Upcoming concerts"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "concerts": {
+      "type": "component",
+      "component": "shared.concert-event",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

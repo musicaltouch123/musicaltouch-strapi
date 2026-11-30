@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_concert_credits",
+  "info": {
+    "displayName": "Concert credit"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

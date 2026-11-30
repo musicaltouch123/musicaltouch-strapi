@@ -1,0 +1,60 @@
+{
+  "kind": "collectionType",
+  "collectionName": "solo_categories",
+  "info": {
+    "singularName": "solo-category",
+    "pluralName": "solo-categories",
+    "displayName": "Solo Category"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "strings",
+        "saxophone",
+        "flute-dizi",
+        "piano",
+        "harp"
+      ],
+      "required": true,
+      "unique": true
+    },
+    "order": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "blurb": {
+      "type": "text"
+    },
+    "card_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "browse_title": {
+      "type": "string"
+    },
+    "breadcrumb_label": {
+      "type": "string"
+    },
+    "video_groups": {
+      "type": "component",
+      "component": "shared.video-group",
+      "repeatable": true
+    }
+  }
+}

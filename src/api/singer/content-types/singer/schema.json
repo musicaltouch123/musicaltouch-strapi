@@ -14,6 +14,10 @@
     "title": {
       "type": "string"
     },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
     "category": {
       "type": "enumeration",
       "enum": [
@@ -43,6 +47,16 @@
         "null"
       ]
     },
+    "gender": {
+      "type": "enumeration",
+      "enum": [
+        "Female",
+        "Male"
+      ]
+    },
+    "order": {
+      "type": "integer"
+    },
     "language": {
       "type": "string"
     },
@@ -54,6 +68,23 @@
         "files",
         "videos",
         "audios"
+      ]
+    },
+    "local_name": {
+      "type": "string"
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "portrait": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
       ]
     },
     "description": {
@@ -121,6 +152,9 @@
         }
       }
     },
+    "note": {
+      "type": "string"
+    },
     "spotlight_image": {
       "type": "media",
       "conditions": {
@@ -141,6 +175,34 @@
         "audios"
       ]
     },
+    "highlights": {
+      "type": "component",
+      "component": "shared.singer-highlight",
+      "repeatable": true,
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "category"
+            },
+            "Exclusive Singers"
+          ]
+        }
+      }
+    },
+    "behind_the_music": {
+      "type": "text",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "category"
+            },
+            "Exclusive Singers"
+          ]
+        }
+      }
+    },
     "spotify_links": {
       "type": "component",
       "component": "shared.text",
@@ -156,6 +218,28 @@
       "relation": "manyToOne",
       "target": "api::youtube-video.youtube-video",
       "inversedBy": "singer"
+    },
+    "reels": {
+      "type": "component",
+      "component": "shared.singer-reel",
+      "repeatable": true
+    },
+    "band_line": {
+      "type": "string"
+    },
+    "also_consider": {
+      "type": "boolean",
+      "default": false,
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "category"
+            },
+            "Exclusive Singers"
+          ]
+        }
+      }
     }
   }
 }

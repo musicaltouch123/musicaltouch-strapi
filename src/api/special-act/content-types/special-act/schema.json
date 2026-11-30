@@ -30,6 +30,11 @@
       "type": "component",
       "component": "shared.about-and-csr-enquiry",
       "repeatable": false
+    },
+    "magician_page": {
+      "type": "component",
+      "component": "shared.magician-page",
+      "repeatable": false
     }
   }
 }

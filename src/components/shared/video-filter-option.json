@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_shared_video_filter_options",
+  "info": { "displayName": "Video filter option" },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string" },
+    "description": { "type": "text" }
+  },
+  "config": {}
+}

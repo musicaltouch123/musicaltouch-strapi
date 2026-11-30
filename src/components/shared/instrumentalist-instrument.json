@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_instrumentalist_instruments",
+  "info": {
+    "displayName": "Instrumentalist instrument"
+  },
+  "options": {},
+  "attributes": {
+    "instrument": {
+      "type": "enumeration",
+      "enum": [
+        "Violin",
+        "Viola",
+        "Cello",
+        "Saxophone",
+        "Flute",
+        "Dizi",
+        "Piano",
+        "Keyboard",
+        "Harp",
+        "Guitar",
+        "Bass",
+        "Drums",
+        "Percussion"
+      ],
+      "required": true
+    }
+  },
+  "config": {}
+}

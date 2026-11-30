@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_instrumentalist_ensemble_notes",
+  "info": {
+    "displayName": "Instrumentalist ensemble note"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "link_text": {
+      "type": "string"
+    },
+    "link_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
