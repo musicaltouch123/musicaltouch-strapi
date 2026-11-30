@@ -1390,6 +1390,7 @@ export interface ApiPartnerCategoryPartnerCategory
       'api::partner-category.partner-category'
     > &
       Schema.Attribute.Private;
+    logo: Schema.Attribute.Media<'images'>;
     order: Schema.Attribute.Integer;
     partners: Schema.Attribute.Relation<'oneToMany', 'api::partner.partner'>;
     publishedAt: Schema.Attribute.DateTime;

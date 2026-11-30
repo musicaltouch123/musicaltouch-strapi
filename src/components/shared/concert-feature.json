@@ -38,16 +38,6 @@
       "allowedTypes": [
         "images"
       ]
-    },
-    "poster_date": {
-      "type": "text"
-    },
-    "poster_logo": {
-      "type": "media",
-      "multiple": false,
-      "allowedTypes": [
-        "images"
-      ]
     }
   },
   "config": {}

@@ -284,8 +284,6 @@ export interface SharedConcertFeature extends Struct.ComponentSchema {
     image: Schema.Attribute.Media<'images'>;
     italic_note: Schema.Attribute.String;
     note: Schema.Attribute.String;
-    poster_date: Schema.Attribute.Text;
-    poster_logo: Schema.Attribute.Media<'images'>;
     section_name: Schema.Attribute.String;
     sub_heading: Schema.Attribute.String;
     tag: Schema.Attribute.String;
