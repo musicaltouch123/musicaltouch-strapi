@@ -2105,11 +2105,6 @@ export interface ApiWeddingWedding extends Struct.SingleTypeSchema {
     hero: Schema.Attribute.Component<'shared.common-hero', false>;
     how_band_fits: Schema.Attribute.Component<'shared.tiles-section', false>;
     image_slider: Schema.Attribute.Component<'shared.image-only', true>;
-    lineup_images: Schema.Attribute.Component<'shared.image-only', true>;
-    lineup_text: Schema.Attribute.Component<
-      'shared.wedding-perk-section',
-      false
-    >;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
