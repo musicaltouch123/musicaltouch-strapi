@@ -77,7 +77,7 @@
     },
     "band_type": {
       "type": "relation",
-      "relation": "manyToOne",
+      "relation": "manyToMany",
       "target": "api::band-type.band-type",
       "inversedBy": "youtube_videos"
     }

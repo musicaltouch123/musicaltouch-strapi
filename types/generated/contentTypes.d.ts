@@ -639,7 +639,7 @@ export interface ApiBandTypeBandType extends Struct.CollectionTypeSchema {
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     youtube_videos: Schema.Attribute.Relation<
-      'oneToMany',
+      'manyToMany',
       'api::youtube-video.youtube-video'
     >;
   };
@@ -2181,7 +2181,7 @@ export interface ApiYoutubeVideoYoutubeVideo
       'api::band-category.band-category'
     >;
     band_type: Schema.Attribute.Relation<
-      'manyToOne',
+      'manyToMany',
       'api::band-type.band-type'
     >;
     cover_if_any: Schema.Attribute.Media<

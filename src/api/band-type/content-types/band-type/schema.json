@@ -59,7 +59,7 @@
     },
     "youtube_videos": {
       "type": "relation",
-      "relation": "oneToMany",
+      "relation": "manyToMany",
       "target": "api::youtube-video.youtube-video",
       "mappedBy": "band_type"
     },
