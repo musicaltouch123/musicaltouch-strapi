@@ -69,11 +69,11 @@
     "duration": {
       "type": "string"
     },
-    "singer": {
+    "singers": {
       "type": "relation",
-      "relation": "oneToMany",
+      "relation": "manyToMany",
       "target": "api::singer.singer",
-      "mappedBy": "youtube_video"
+      "mappedBy": "youtube_videos"
     },
     "band_type": {
       "type": "relation",

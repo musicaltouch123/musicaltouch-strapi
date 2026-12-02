@@ -177,8 +177,6 @@
     },
     "highlights": {
       "type": "component",
-      "component": "shared.singer-highlight",
-      "repeatable": true,
       "conditions": {
         "visible": {
           "==": [
@@ -188,7 +186,9 @@
             "Exclusive Singers"
           ]
         }
-      }
+      },
+      "component": "shared.singer-highlight",
+      "repeatable": true
     },
     "behind_the_music": {
       "type": "text",
@@ -213,11 +213,11 @@
       "component": "shared.youtube-with-cover",
       "repeatable": true
     },
-    "youtube_video": {
+    "youtube_videos": {
       "type": "relation",
-      "relation": "manyToOne",
+      "relation": "manyToMany",
       "target": "api::youtube-video.youtube-video",
-      "inversedBy": "singer"
+      "inversedBy": "singers"
     },
     "reels": {
       "type": "component",
@@ -229,7 +229,6 @@
     },
     "also_consider": {
       "type": "boolean",
-      "default": false,
       "conditions": {
         "visible": {
           "==": [
@@ -239,7 +238,8 @@
             "Exclusive Singers"
           ]
         }
-      }
+      },
+      "default": false
     }
   }
 }

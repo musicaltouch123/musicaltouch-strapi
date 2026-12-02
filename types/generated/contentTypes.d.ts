@@ -1745,8 +1745,8 @@ export interface ApiSingerSinger extends Struct.CollectionTypeSchema {
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     youtube_link: Schema.Attribute.String;
-    youtube_video: Schema.Attribute.Relation<
-      'manyToOne',
+    youtube_videos: Schema.Attribute.Relation<
+      'manyToMany',
       'api::youtube-video.youtube-video'
     >;
   };
@@ -2202,7 +2202,7 @@ export interface ApiYoutubeVideoYoutubeVideo
     occasion: Schema.Attribute.String;
     other_artists: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
-    singer: Schema.Attribute.Relation<'oneToMany', 'api::singer.singer'>;
+    singers: Schema.Attribute.Relation<'manyToMany', 'api::singer.singer'>;
     slug: Schema.Attribute.UID<'title'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
