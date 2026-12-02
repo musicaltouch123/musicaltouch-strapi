@@ -36,9 +36,6 @@
       "type": "component",
       "component": "shared.about-and-csr-enquiry",
       "repeatable": false
-    },
-    "test_text": {
-      "type": "string"
     }
   }
 }

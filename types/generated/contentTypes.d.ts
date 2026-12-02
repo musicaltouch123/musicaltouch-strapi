@@ -476,7 +476,6 @@ export interface ApiAboutAbout extends Struct.SingleTypeSchema {
     >;
     our_story: Schema.Attribute.Component<'shared.about-our-story', false>;
     publishedAt: Schema.Attribute.DateTime;
-    test_text: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
