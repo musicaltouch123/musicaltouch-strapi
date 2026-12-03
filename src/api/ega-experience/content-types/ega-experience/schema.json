@@ -40,6 +40,11 @@
       "type": "component",
       "component": "shared.concert-nav",
       "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

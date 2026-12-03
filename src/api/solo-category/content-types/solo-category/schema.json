@@ -13,15 +13,14 @@
   "attributes": {
     "category": {
       "type": "enumeration",
+      "required": true,
       "enum": [
         "strings",
         "saxophone",
         "flute-dizi",
         "piano",
         "harp"
-      ],
-      "required": true,
-      "unique": true
+      ]
     },
     "order": {
       "type": "integer"
@@ -55,6 +54,11 @@
       "type": "component",
       "component": "shared.video-group",
       "repeatable": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

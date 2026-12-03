@@ -35,6 +35,11 @@
       "type": "component",
       "component": "shared.magician-page",
       "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

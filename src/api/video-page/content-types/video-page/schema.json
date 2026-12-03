@@ -11,10 +11,35 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "hero": { "type": "component", "component": "shared.common-hero-without-image", "repeatable": false },
-    "ambiences": { "type": "component", "component": "shared.video-filter-option", "repeatable": true },
-    "popular_singers": { "type": "component", "component": "shared.text", "repeatable": true },
-    "popular_venues": { "type": "component", "component": "shared.text", "repeatable": true },
-    "enquiry": { "type": "component", "component": "shared.about-and-csr-enquiry", "repeatable": false }
+    "hero": {
+      "type": "component",
+      "component": "shared.common-hero-without-image",
+      "repeatable": false
+    },
+    "ambiences": {
+      "type": "component",
+      "component": "shared.video-filter-option",
+      "repeatable": true
+    },
+    "popular_singers": {
+      "type": "component",
+      "component": "shared.text",
+      "repeatable": true
+    },
+    "popular_venues": {
+      "type": "component",
+      "component": "shared.text",
+      "repeatable": true
+    },
+    "enquiry": {
+      "type": "component",
+      "component": "shared.about-and-csr-enquiry",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
   }
 }
