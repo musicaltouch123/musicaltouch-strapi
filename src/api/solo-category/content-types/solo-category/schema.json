@@ -54,11 +54,6 @@
       "type": "component",
       "component": "shared.video-group",
       "repeatable": true
-    },
-    "seo": {
-      "type": "component",
-      "component": "shared.seo",
-      "repeatable": false
     }
   }
 }

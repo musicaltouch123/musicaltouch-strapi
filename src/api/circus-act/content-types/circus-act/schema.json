@@ -48,11 +48,6 @@
       "type": "relation",
       "relation": "oneToOne",
       "target": "api::youtube-video.youtube-video"
-    },
-    "seo": {
-      "type": "component",
-      "component": "shared.seo",
-      "repeatable": false
     }
   }
 }

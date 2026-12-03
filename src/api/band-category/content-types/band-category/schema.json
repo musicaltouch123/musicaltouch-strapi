@@ -25,11 +25,6 @@
       "relation": "oneToMany",
       "target": "api::youtube-video.youtube-video",
       "mappedBy": "band_category"
-    },
-    "seo": {
-      "type": "component",
-      "component": "shared.seo",
-      "repeatable": false
     }
   }
 }

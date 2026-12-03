@@ -30,11 +30,6 @@
       "relation": "oneToMany",
       "target": "api::partner.partner",
       "mappedBy": "category"
-    },
-    "seo": {
-      "type": "component",
-      "component": "shared.seo",
-      "repeatable": false
     }
   }
 }
