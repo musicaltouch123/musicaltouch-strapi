@@ -36,6 +36,11 @@
       "type": "component",
       "component": "shared.about-and-csr-enquiry",
       "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }
