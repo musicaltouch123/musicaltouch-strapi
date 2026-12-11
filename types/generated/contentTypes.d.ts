@@ -1392,7 +1392,7 @@ export interface ApiPartnerCategoryPartnerCategory
       Schema.Attribute.Private;
     logo: Schema.Attribute.Media<'images'>;
     order: Schema.Attribute.Integer;
-    partners: Schema.Attribute.Relation<'oneToMany', 'api::partner.partner'>;
+    partners: Schema.Attribute.Relation<'manyToMany', 'api::partner.partner'>;
     publishedAt: Schema.Attribute.DateTime;
     title: Schema.Attribute.String & Schema.Attribute.Required;
     updatedAt: Schema.Attribute.DateTime;
@@ -1412,8 +1412,8 @@ export interface ApiPartnerPartner extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
-    category: Schema.Attribute.Relation<
-      'manyToOne',
+    categories: Schema.Attribute.Relation<
+      'manyToMany',
       'api::partner-category.partner-category'
     >;
     createdAt: Schema.Attribute.DateTime;
