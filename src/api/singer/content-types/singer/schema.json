@@ -88,17 +88,7 @@
       ]
     },
     "description": {
-      "type": "text",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "category"
-            },
-            "Exclusive Singers"
-          ]
-        }
-      }
+      "type": "text"
     },
     "insta_link": {
       "type": "string",
