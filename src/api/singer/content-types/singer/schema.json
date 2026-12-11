@@ -91,43 +91,13 @@
       "type": "text"
     },
     "insta_link": {
-      "type": "string",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "category"
-            },
-            "Exclusive Singers"
-          ]
-        }
-      }
+      "type": "string"
     },
     "youtube_link": {
-      "type": "string",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "category"
-            },
-            "Exclusive Singers"
-          ]
-        }
-      }
+      "type": "string"
     },
     "tiktok_link": {
-      "type": "string",
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "category"
-            },
-            "Exclusive Singers"
-          ]
-        }
-      }
+      "type": "string"
     },
     "one_liner": {
       "type": "string",
