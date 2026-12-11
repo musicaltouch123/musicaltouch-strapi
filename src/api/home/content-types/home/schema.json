@@ -60,6 +60,11 @@
       "type": "component",
       "component": "shared.singers-with-category",
       "repeatable": true
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
     }
   }
 }

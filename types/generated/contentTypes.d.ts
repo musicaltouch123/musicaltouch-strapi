@@ -476,6 +476,7 @@ export interface ApiAboutAbout extends Struct.SingleTypeSchema {
     >;
     our_story: Schema.Attribute.Component<'shared.about-our-story', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -518,6 +519,7 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     slug: Schema.Attribute.UID<'title'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
@@ -743,6 +745,7 @@ export interface ApiCircusActsPageCircusActsPage
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -776,6 +779,7 @@ export interface ApiConcertsPageConcertsPage extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -808,6 +812,7 @@ export interface ApiCorporateEmceeCorporateEmcee
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -854,6 +859,7 @@ export interface ApiCorporateCorporate extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     rating_section: Schema.Attribute.Component<'shared.rating-section', false>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     singer: Schema.Attribute.Component<'shared.surprise-singer-scetion', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -894,6 +900,7 @@ export interface ApiCsrCsr extends Struct.SingleTypeSchema {
       false
     >;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -931,6 +938,7 @@ export interface ApiCustomInstrumentalCustomInstrumental
     other_ensembles: Schema.Attribute.Component<'shared.band-format', false>;
     overview: Schema.Attribute.Component<'shared.band-overview', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1008,6 +1016,7 @@ export interface ApiDjDj extends Struct.SingleTypeSchema {
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::dj.dj'> &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1041,6 +1050,7 @@ export interface ApiEchoesOfUsEchoesOfUs extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     next_link: Schema.Attribute.Component<'shared.concert-nav', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     stage_photo: Schema.Attribute.Component<'shared.concert-stage', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1076,6 +1086,7 @@ export interface ApiEgaExperienceEgaExperience extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     next_link: Schema.Attribute.Component<'shared.concert-nav', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     upcoming: Schema.Attribute.Component<'shared.concert-upcoming', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1193,6 +1204,7 @@ export interface ApiHomeHome extends Struct.SingleTypeSchema {
     occasion: Schema.Attribute.Component<'shared.occasion', false>;
     publishedAt: Schema.Attribute.DateTime;
     rating_section: Schema.Attribute.Component<'shared.rating-section', false>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     singer_list: Schema.Attribute.Component<
       'shared.singers-with-category',
       true
@@ -1281,6 +1293,7 @@ export interface ApiInstrumentalistsPageInstrumentalistsPage
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     soloists_section: Schema.Attribute.Component<
       'shared.section-heading',
       false
@@ -1319,6 +1332,7 @@ export interface ApiJazzBandJazzBand extends Struct.SingleTypeSchema {
     other_ensembles: Schema.Attribute.Component<'shared.band-format', false>;
     overview: Schema.Attribute.Component<'shared.band-overview', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1462,6 +1476,7 @@ export interface ApiPartnersPagePartnersPage extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1497,6 +1512,7 @@ export interface ApiPercussionEnsemblePercussionEnsemble
     other_ensembles: Schema.Attribute.Component<'shared.band-format', false>;
     overview: Schema.Attribute.Component<'shared.band-overview', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1532,6 +1548,7 @@ export interface ApiPopOrchestraPopOrchestra extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     other_ensembles: Schema.Attribute.Component<'shared.band-format', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     singer: Schema.Attribute.Component<'shared.surprise-singer-scetion', false>;
     testimonials: Schema.Attribute.Component<
       'shared.testimonial-section',
@@ -1566,6 +1583,7 @@ export interface ApiPrivacyPolicyPrivacyPolicy extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1610,6 +1628,7 @@ export interface ApiPrivatePartyPrivateParty extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     rating_section: Schema.Attribute.Component<'shared.rating-section', false>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     services_note: Schema.Attribute.Component<'shared.quote', false>;
     singer: Schema.Attribute.Component<'shared.surprise-singer-scetion', false>;
     updatedAt: Schema.Attribute.DateTime;
@@ -1649,6 +1668,7 @@ export interface ApiSignatureBandSignatureBand extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1679,6 +1699,7 @@ export interface ApiSingerPageSingerPage extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     search_suggestions: Schema.Attribute.Component<'shared.text', true>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1771,8 +1792,7 @@ export interface ApiSoloCategorySoloCategory
     category: Schema.Attribute.Enumeration<
       ['strings', 'saxophone', 'flute-dizi', 'piano', 'harp']
     > &
-      Schema.Attribute.Required &
-      Schema.Attribute.Unique;
+      Schema.Attribute.Required;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1826,6 +1846,7 @@ export interface ApiSpecialActSpecialAct extends Struct.SingleTypeSchema {
       false
     >;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1867,6 +1888,7 @@ export interface ApiSpecialtyEnsembleSpecialtyEnsemble
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1900,6 +1922,7 @@ export interface ApiStringQuartetStringQuartet extends Struct.SingleTypeSchema {
     overview: Schema.Attribute.Component<'shared.band-section', false>;
     publishedAt: Schema.Attribute.DateTime;
     repertoire: Schema.Attribute.Component<'shared.repertoire-section', false>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     story_section: Schema.Attribute.Component<'shared.story-banner', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -1931,6 +1954,7 @@ export interface ApiTermsOfServiceTermsOfService
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -2008,6 +2032,7 @@ export interface ApiTestimonialsPageTestimonialsPage
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     review_widgets: Schema.Attribute.Component<'shared.review-widget', true>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -2040,6 +2065,7 @@ export interface ApiVideoPageVideoPage extends Struct.SingleTypeSchema {
     popular_singers: Schema.Attribute.Component<'shared.text', true>;
     popular_venues: Schema.Attribute.Component<'shared.text', true>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -2071,6 +2097,7 @@ export interface ApiWeddingEmceeWeddingEmcee extends Struct.SingleTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -2113,6 +2140,7 @@ export interface ApiWeddingWedding extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
     rating_section: Schema.Attribute.Component<'shared.rating-section', false>;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     singer: Schema.Attribute.Component<'shared.surprise-singer-scetion', false>;
     timeline_box: Schema.Attribute.Component<'shared.timeline-section', false>;
     updatedAt: Schema.Attribute.DateTime;
@@ -2154,6 +2182,7 @@ export interface ApiWorshipBandWorshipBand extends Struct.SingleTypeSchema {
     other_ensembles: Schema.Attribute.Component<'shared.band-format', false>;
     overview: Schema.Attribute.Component<'shared.band-overview', false>;
     publishedAt: Schema.Attribute.DateTime;
+    seo: Schema.Attribute.Component<'shared.seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;

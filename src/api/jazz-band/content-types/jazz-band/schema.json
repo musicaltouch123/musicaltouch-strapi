@@ -11,10 +11,35 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "hero": { "type": "component", "component": "shared.about-and-csr-first-component", "repeatable": false },
-    "overview": { "type": "component", "component": "shared.band-overview", "repeatable": false },
-    "video_section": { "type": "component", "component": "shared.video-section", "repeatable": false },
-    "other_ensembles": { "type": "component", "component": "shared.band-format", "repeatable": false },
-    "enquiry": { "type": "component", "component": "shared.about-and-csr-enquiry", "repeatable": false }
+    "hero": {
+      "type": "component",
+      "component": "shared.about-and-csr-first-component",
+      "repeatable": false
+    },
+    "overview": {
+      "type": "component",
+      "component": "shared.band-overview",
+      "repeatable": false
+    },
+    "video_section": {
+      "type": "component",
+      "component": "shared.video-section",
+      "repeatable": false
+    },
+    "other_ensembles": {
+      "type": "component",
+      "component": "shared.band-format",
+      "repeatable": false
+    },
+    "enquiry": {
+      "type": "component",
+      "component": "shared.about-and-csr-enquiry",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
   }
 }
